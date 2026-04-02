@@ -2,7 +2,7 @@ yfinance
 pandas 
 numpy 
 streamlit
-plotly.express 
+plotly 
 seaborn 
 matplotlib
-scipy.optimize
+scipy
