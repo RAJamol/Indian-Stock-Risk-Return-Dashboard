@@ -4,5 +4,5 @@ numpy
 streamlit
 plotly.express 
 seaborn 
-matplotlib.pyplot
+matplotlib
 scipy.optimize
